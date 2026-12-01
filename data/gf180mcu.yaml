@@ -1,0 +1,9 @@
+DESIGN_NAME: prince
+PDK: gf180mcuD
+VERILOG_FILES:
+  - dir::../src/rtl/prince.v
+  - dir::../src/rtl/prince_core.v
+VERILOG_INCLUDE_DIRS:
+  - dir::../src/rtl
+CLOCK_PORT: clk
+CLOCK_PERIOD: 100 # ns (10 MHz)
